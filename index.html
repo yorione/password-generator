@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>パスワードジェネレーター</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 パスワードジェネレーター</h1>
+
+        <div class="settings">
+            <div class="setting-group">
+                <label for="count">生成個数:</label>
+                <input type="number" id="count" min="1" max="50" value="5">
+            </div>
+
+            <div class="setting-group">
+                <label for="length">パスワード長:</label>
+                <input type="number" id="length" min="4" max="128" value="16">
+            </div>
+
+            <div class="setting-group">
+                <label>文字種:</label>
+                <div class="checkboxes">
+                    <label>
+                        <input type="checkbox" id="uppercase" checked>
+                        大文字 (A-Z)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="lowercase" checked>
+                        小文字 (a-z)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="numbers" checked>
+                        数字 (0-9)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="symbolsBasic" checked>
+                        基本記号 (!@#$%^&*)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="symbolsExtra">
+                        その他記号 (-_=+[]{}|;:,.<>?/~)
+                    </label>
+                </div>
+            </div>
+
+            <button id="generateBtn" class="generate-btn">パスワードを生成</button>
+        </div>
+
+        <div id="output" class="output">
+            <p class="hint">パスワードを生成してください</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
