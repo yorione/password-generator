@@ -129,7 +129,6 @@ input[type="number"]:focus {
 
 /* パスワードリスト */
 .password-list {
-    list-style: none; /* ●を消す */
     display: flex;
     flex-direction: column;
     gap: 10px; /* 各パスワードの間隔 */

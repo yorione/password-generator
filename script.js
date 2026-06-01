@@ -112,20 +112,18 @@ function generatePasswords() {
 // 6. パスワードを画面に表示
 // ========================================
 function displayPasswords(passwords) {
-    // リストを作成
-    const ul = document.createElement('ul');
-    ul.className = 'password-list';
+    const container = document.createElement('div');
+    container.className = 'password-list';
 
     passwords.forEach(password => {
-        const li = document.createElement('li');
-        li.className = 'password-item';
-        li.textContent = password;
-        ul.appendChild(li);
+        const div = document.createElement('div');
+        div.className = 'password-item';
+        div.textContent = password;
+        container.appendChild(div);
     });
 
-    // 出力エリアを更新
     output.innerHTML = '';
-    output.appendChild(ul);
+    output.appendChild(container);
 }
 
 // ========================================
